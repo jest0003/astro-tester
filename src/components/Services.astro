@@ -1,0 +1,67 @@
+---
+import Service from "../components/Service.astro";
+---
+
+<section id="services">
+  <h2>Vores Services</h2>
+  <div class="services-container"></div>
+  <Service title="Service 1" beskrivelse="Beskrivelse af service 1" />
+  <Service title="Service 2" beskrivelse="Beskrivelse af service 2" />
+  <Service title="Srvice3" beskrivelse="Beskrivelse af service 3" />
+</section>
+
+<style>
+  #services {
+    padding: 5rem 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  #services h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 4rem;
+    color: #2d3748;
+  }
+
+  .services-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+  }
+
+  .service {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 300px;
+    max-width: 350px;
+    text-align: center;
+    border-top: 4px solid #667eea;
+  }
+
+  .service:nth-child(2) {
+    border-top-color: #ff6b6b;
+  }
+
+  .service:nth-child(3) {
+    border-top-color: #48bb78;
+  }
+
+  .service h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #2d3748;
+  }
+
+  .service p {
+    color: #718096;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+</style>
